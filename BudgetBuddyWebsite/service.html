@@ -1,272 +1,128 @@
 <!DOCTYPE html>
-<html>
+<html lang="id">
   <head>
-    <!-- Basic -->
     <meta charset="utf-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <!-- Mobile Metas -->
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1, shrink-to-fit=no"
-    />
-    <!-- Site Metas -->
-    <meta name="keywords" content="" />
-    <meta name="description" content="" />
-    <meta name="author" content="" />
-    <link rel="shortcut icon" href="images/favicon.png" type="" />
-
-    <title>BudgetBuddy</title>
-
-    <!-- bootstrap core css -->
-    <link rel="stylesheet" type="text/css" href="css/bootstrap.css" />
-
-    <!-- fonts style -->
-    <link
-      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap"
-      rel="stylesheet"
-    />
-
-    <!--owl slider stylesheet -->
-    <link
-      rel="stylesheet"
-      type="text/css"
-      href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"
-    />
-
-    <!-- font awesome style -->
-    <link href="css/font-awesome.min.css" rel="stylesheet" />
-
-    <!-- Custom styles for this template -->
-    <link href="css/style.css" rel="stylesheet" />
-    <!-- responsive style -->
-    <link href="css/responsive.css" rel="stylesheet" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Layanan BudgetBuddy — Catat Cepat, 4 Kartu Budget Otomatis, Catatan Tagihan, dan Analisis Arus Kas." />
+    <link rel="shortcut icon" href="images/favicon.png" type="image/png" />
+    <title>Layanan Kami — BudgetBuddy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
   </head>
 
-  <body class="sub_page">
-    <div class="hero_area">
-      <div class="hero_bg_box">
-        <div class="bg_img_box">
-          <img src="images/hero-bg.png" alt="" />
-        </div>
+  <body>
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a class="brand-link" href="index.html">
+          <span class="brand-mark" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></svg></span>
+          <span>BudgetBuddy</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false" data-nav-toggle>
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        </button>
+        <nav class="nav-menu" data-nav-menu aria-label="Navigasi utama">
+          <ul class="nav-links">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="about.html">Tentang</a></li>
+            <li><a class="active" href="service.html">Layanan</a></li>
+            <li><a href="why.html">Keunggulan</a></li>
+            <li><a href="team.html">Profil Kami</a></li>
+          </ul>
+          <a class="btn btn-coral" href="https://budgetbuddybeta.streamlit.app/" target="_blank" rel="noopener">Buka Aplikasi</a>
+        </nav>
       </div>
+    </header>
 
-      <!-- header section strats -->
-      <header class="header_section">
-        <div class="container-fluid">
-          <nav class="navbar navbar-expand-lg custom_nav-container">
-            <a class="navbar-brand" href="index.html">
-              <span> BudgetBuddy </span>
-            </a>
-
-            <button
-              class="navbar-toggler"
-              type="button"
-              data-toggle="collapse"
-              data-target="#navbarSupportedContent"
-              aria-controls="navbarSupportedContent"
-              aria-expanded="false"
-              aria-label="Toggle navigation"
-            >
-              <span class=""> </span>
-            </button>
-
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
-              <ul class="navbar-nav">
-                <li class="nav-item">
-                  <a class="nav-link" href="index.html">Beranda </a>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link" href="about.html"> Tentang </a>
-                </li>
-                <li class="nav-item active">
-                  <a class="nav-link" href="service.html"
-                    >Layanan <span class="sr-only">(current)</span>
-                  </a>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link" href="why.html">Keunggulan</a>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link" href="team.html">Profil Kami</a>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link" href="#">
-                    <i class="fa fa-user" aria-hidden="true"></i> Masuk</a
-                  >
-                </li>
-                <form class="form-inline">
-                  <button class="btn my-2 my-sm-0 nav_search-btn" type="submit">
-                    <i class="fa fa-search" aria-hidden="true"></i>
-                  </button>
-                </form>
-              </ul>
-            </div>
-          </nav>
-        </div>
-      </header>
-      <!-- end header section -->
-    </div>
-
-    <!-- service section -->
-
-    <section class="service_section layout_padding">
-      <div class="service_container">
+    <main>
+      <section class="sub-hero">
         <div class="container">
-          <div class="heading_container heading_center">
-            <h2>Layanan <span>Kami</span></h2>
-            <p>
-              BudgetBuddy memberdayakan Anda untuk mengendalikan keuangan dengan
-              layanan manajemen pendapatan dan pengeluaran yang komprehensif,
-              pelacakan anggaran yang dipersonalisasi, serta analisis dan
-              pelaporan keuangan yang mendalam.
-            </p>
+          <h1>Layanan Kami</h1>
+          <p>Empat fitur inti yang saling terhubung dalam satu dashboard bento berwarna: Catat Cepat, 4 Kartu Budget Otomatis, Catatan Tagihan, dan Analisis Grafik.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="advantages-grid" style="margin-bottom: 2.5rem;">
+            <article class="advantage-cell">
+              <div class="adv-icon coral" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></svg></div>
+              <h3>Budget Manager &amp; Catat Cepat</h3>
+              <p>Catat pengeluaran, pendapatan, maupun tagihan dari satu kartu cepat di samping saldo utama, lengkapi riwayat, dan unduh CSV kapan saja.</p>
+            </article>
+            <article class="advantage-cell">
+              <div class="adv-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="7" height="7" x="3" y="3" rx="1.5"/><rect width="7" height="7" x="14" y="3" rx="1.5"/><rect width="7" height="7" x="14" y="14" rx="1.5"/><rect width="7" height="7" x="3" y="14" rx="1.5"/></svg></div>
+              <h3>Budget Monitoring Otomatis</h3>
+              <p>4 kartu pastel (Makan &amp; Harian, Transportasi, Tagihan &amp; Utilitas, Hiburan &amp; Lainnya) langsung menghitung proporsi belanja bulanan secara otomatis.</p>
+            </article>
+            <article class="advantage-cell">
+              <div class="adv-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg></div>
+              <h3>Catatan Tagihan</h3>
+              <p>Pantau hitung mundur jatuh tempo tagihan rutin dan klik Lunas untuk langsung mencatatnya ke riwayat pengeluaran.</p>
+            </article>
+            <article class="advantage-cell">
+              <div class="adv-icon coral" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12c.552 0 1.005-.449.95-.998a10 10 0 0 0-8.953-8.951c-.55-.055-.998.398-.998.95v8a1 1 0 0 0 1 1z"/><path d="M21.21 15.89A10 10 0 1 1 8 2.83"/></svg></div>
+              <h3>Analysis &amp; Reports</h3>
+              <p>Grafik donat Cobalt &amp; Coral menampilkan perbandingan pendapatan vs pengeluaran secara instan di layar utama.</p>
+            </article>
           </div>
-          <div class="row">
-            <div class="col-md-4">
-              <div class="box">
-                <div class="img-box">
-                  <img src="images/s1.png" alt="" />
-                </div>
-                <div class="detail-box">
-                  <h5>Budget Manager</h5>
-                  <p>
-                    mencatat semua pendapatan dan pengeluaran dengan mudah serta
-                    melihat riwayat transaksi dan memantau bagimana budget
-                    digunakan atau diterima.
-                  </p>
-                </div>
-              </div>
+
+          <div class="cta-band">
+            <div>
+              <h2>Lihat langsung semua fitur ini di aplikasi</h2>
+              <p>Coba mode akun demo 1-klik tanpa perlu mendaftar terlebih dahulu.</p>
             </div>
-            <div class="col-md-4">
-              <div class="box">
-                <div class="img-box">
-                  <img src="images/s2.png" alt="" />
-                </div>
-                <div class="detail-box">
-                  <h5>Budget Monitoring</h5>
-                  <p>
-                    membuat dan memantau anggaran bulanan atau mingguan untuk berbagai
-                    kategori seperti makanan, transportasi, hiburan, dan
-                    lainnya.
-                    <br><br>
-                  </p>
-                </div>
-              </div>
-            </div>
-            <div class="col-md-4">
-              <div class="box">
-                <div class="img-box">
-                  <img src="images/s3.png" alt="" />
-                </div>
-                <div class="detail-box">
-                  <h5>Analysis and reports</h5>
-                  <p>
-                    menyediakan grafik dan laporan yang menunjukkan pola
-                    pengeluaran dan pendapatan serta analisis tren untuk membantu pengguna memahami
-                    kebiasaan keuangan mereka.
-                  </p>
-                </div>
-              </div>
-            </div>
+            <a class="btn btn-coral" href="https://budgetbuddybeta.streamlit.app/" target="_blank" rel="noopener">Buka Aplikasi</a>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
+    </main>
 
-    <!-- end service section -->
-
-    <!-- info section -->
-
-    <section class="info_section layout_padding2">
+    <footer class="site-footer">
       <div class="container">
-        <div class="row">
-          <div class="col-md-6 col-lg-3 info_col">
-            <div class="info_contact">
-              <h4>Address</h4>
-              <div class="contact_link_box">
-                <a href="">
-                  <i class="fa fa-map-marker" aria-hidden="true"></i>
-                  <span> Binus Anggrek, Jl. Raya Kb. Jeruk No.27, RT.1/RW.9, Kemanggisan, Kec. Palmerah, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11530 </span>
-                </a>
-                <a href="">
-                  <i class="fa fa-phone" aria-hidden="true"></i>
-                  <span> Call +62 891234567 </span>
-                </a>
-                <a href="">
-                  <i class="fa fa-envelope" aria-hidden="true"></i>
-                  <span> BudgetBuddy@gmail.com  </span>
-                </a>
-              </div>
-            </div>
-            <div class="info_social">
-              <a href="">
-                <i class="fa fa-facebook" aria-hidden="true"></i>
-              </a>
-              <a href="">
-                <i class="fa fa-twitter" aria-hidden="true"></i>
-              </a>
-              <a href="">
-                <i class="fa fa-linkedin" aria-hidden="true"></i>
-              </a>
-              <a href="">
-                <i class="fa fa-instagram" aria-hidden="true"></i>
-              </a>
+        <div class="footer-grid">
+          <div class="footer-col">
+            <a class="brand-link" href="index.html" style="margin-bottom: 0.75rem;">
+              <span class="brand-mark" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></svg></span>
+              <span>BudgetBuddy</span>
+            </a>
+            <p>Aplikasi pengelola keuangan pribadi dengan kartu budget otomatis, Catat Cepat, dan analisis arus kas.</p>
+          </div>
+          <div class="footer-col">
+            <h4>Alamat &amp; Kontak</h4>
+            <div class="footer-contact">
+              <div class="footer-contact-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Binus Anggrek, Jl. Raya Kb. Jeruk No.27, Kemanggisan, Palmerah, Jakarta Barat 11530</span></div>
+              <div class="footer-contact-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>+62 891234567</span></div>
+              <div class="footer-contact-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><span>BudgetBuddy@gmail.com</span></div>
             </div>
           </div>
-          <div class="col-md-6 col-lg-3 info_col">
-            <div class="info_detail">
-              <h4>Info</h4>
-              <p>
-                Budget Buddy adalah aplikasi keuangan mobile yang dirancang
-                untuk membantu Anda mengelola uang dengan mudah dan mencapai
-                tujuan keuangan Anda.
-              </p>
-            </div>
+          <div class="footer-col">
+            <h4>Tautan</h4>
+            <ul class="footer-links">
+              <li><a href="index.html">Beranda</a></li>
+              <li><a href="about.html">Tentang</a></li>
+              <li><a class="active" href="service.html">Layanan</a></li>
+              <li><a href="why.html">Keunggulan</a></li>
+              <li><a href="team.html">Profil Kami</a></li>
+            </ul>
           </div>
-          <div class="col-md-6 col-lg-2 mx-auto info_col">
-            <div class="info_link_box">
-              <h4>Tautan</h4>
-              <div class="info_links">
-                <a class="active" href="index.html"> Beranda </a>
-                <a class="" href="about.html"> Tentang </a>
-                <a class="" href="service.html"> Layanan </a>
-                <a class="" href="why.html"> Keunggulan </a>
-                <a class="" href="team.html"> Profil Kami </a>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-3 info_col">
+          <div class="footer-col">
             <h4>Berlangganan</h4>
-            <form action="#">
-              <input type="text" placeholder="Masukkan Email" />
-              <button type="submit">Berlangganan</button>
+            <p>Dapatkan kabar pembaruan BudgetBuddy lewat email.</p>
+            <form class="subscribe-form" data-subscribe-form>
+              <input type="email" placeholder="Masukkan Email" aria-label="Masukkan Email" required />
+              <button class="btn btn-coral" type="submit">Berlangganan</button>
+              <div class="subscribe-msg" data-subscribe-msg aria-live="polite"></div>
             </form>
           </div>
         </div>
+        <div class="footer-bottom">
+          <span>&copy; 2026 BudgetBuddy &bull; Kelompok 12 Software Engineering</span>
+          <a href="https://budgetbuddybeta.streamlit.app/" target="_blank" rel="noopener" style="color: #2563eb; font-weight: 700;">Buka Aplikasi Web</a>
+        </div>
       </div>
-    </section>
-
-    <!-- end info section -->
-
-    <!-- jQery -->
-    <script type="text/javascript" src="js/jquery-3.4.1.min.js"></script>
-    <!-- popper js -->
-    <script
-      src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
-      integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo"
-      crossorigin="anonymous"
-    ></script>
-    <!-- bootstrap js -->
-    <script type="text/javascript" src="js/bootstrap.js"></script>
-    <!-- owl slider -->
-    <script
-      type="text/javascript"
-      src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"
-    ></script>
-    <!-- custom js -->
-    <script type="text/javascript" src="js/custom.js"></script>
-    <!-- Google Map -->
-    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCh39n5U-4IoWpsVGUHWdqB6puEkhRLdmI&callback=myMap"></script>
-    <!-- End Google Map -->
+    </footer>
+    <script src="js/custom.js"></script>
   </body>
 </html>
