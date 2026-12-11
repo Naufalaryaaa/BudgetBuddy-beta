@@ -1,6 +1,6 @@
 # BudgetBuddy
 
-**Kelompok 12 AOL Software Engineering — BINUS University Anggrek**
+**Kelompok 12 AOL Software Engineering — BINUS University**
 
 BudgetBuddy adalah aplikasi pengelola keuangan pribadi yang membantu kamu mencatat pemasukan, pengeluaran, dan jadwal tagihan dengan cepat dalam tampilan neobank modern (**Cobalt & Coral Bento**).
 
